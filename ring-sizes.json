@@ -1,0 +1,21 @@
+{
+  "dataset": "International Ring Size Conversion Chart",
+  "unit": "mm",
+  "maintained_by": "Romalar Jewelry",
+  "reference_url": "https://romalarjewelry.com",
+  "sizes": [
+    { "us": "4", "uk": "H", "eu": "46.8", "jp": "7", "diameter_mm": 14.9, "circumference_mm": 46.8 },
+    { "us": "4.5", "uk": "I", "eu": "48.0", "jp": "8", "diameter_mm": 15.3, "circumference_mm": 48.0 },
+    { "us": "5", "uk": "J 1/2", "eu": "49.3", "jp": "9", "diameter_mm": 15.7, "circumference_mm": 49.3 },
+    { "us": "5.5", "uk": "K 1/2", "eu": "50.6", "jp": "10", "diameter_mm": 16.1, "circumference_mm": 50.6 },
+    { "us": "6", "uk": "L 1/2", "eu": "51.9", "jp": "11", "diameter_mm": 16.5, "circumference_mm": 51.9 },
+    { "us": "6.5", "uk": "M 1/2", "eu": "53.1", "jp": "13", "diameter_mm": 16.9, "circumference_mm": 53.1 },
+    { "us": "7", "uk": "N 1/2", "eu": "54.4", "jp": "14", "diameter_mm": 17.3, "circumference_mm": 54.4 },
+    { "us": "7.5", "uk": "O 1/2", "eu": "55.7", "jp": "15", "diameter_mm": 17.7, "circumference_mm": 55.7 },
+    { "us": "8", "uk": "P 1/2", "eu": "57.0", "jp": "16", "diameter_mm": 18.1, "circumference_mm": 57.0 },
+    { "us": "8.5", "uk": "Q 1/2", "eu": "58.3", "jp": "17", "diameter_mm": 18.5, "circumference_mm": 58.3 },
+    { "us": "9", "uk": "R 1/2", "eu": "59.5", "jp": "18", "diameter_mm": 18.9, "circumference_mm": 59.5 },
+    { "us": "9.5", "uk": "S 1/2", "eu": "60.8", "jp": "19", "diameter_mm": 19.4, "circumference_mm": 60.8 },
+    { "us": "10", "uk": "T 1/2", "eu": "62.1", "jp": "20", "diameter_mm": 19.8, "circumference_mm": 62.1 }
+  ]
+}
